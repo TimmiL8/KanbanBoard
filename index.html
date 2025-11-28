@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="main-container">
+        <div id="todo-container" class="column-container">
+            <section>
+                <div class="title-container">
+                    <h3>
+                        TO-DO
+                    </h3>
+                    <button onclick="toggleAddTaskWindow()">Add</button>
+                </div>
+                <ul id="todo-list" class="list">
+
+                </ul>
+            </section>
+        </div>
+        <div id="in-progress-container" class="column-container">
+            <section>
+                <div>
+                    <h3>
+                        In Progress
+                    </h3>
+                </div>
+                <ul id="in-progress-list" class="list">
+
+                </ul>
+            </section>
+        </div>
+        <div id="done-container" class="column-container">
+            <section>
+               <div>
+                   <h3>
+                       Done
+                   </h3>
+               </div>
+                <ul id="done-list" class="list">
+
+                </ul>
+            </section>
+        </div>
+    </div>
+
+    <div id="add-task-window">
+        <button id="close" onclick="toggleAddTaskWindow()">X</button>
+        <div id="modal-window">
+            <label for="task-name"></label>
+            <input type="text" placeholder="Task Name" id="task-name">
+            <label for="task-description"></label>
+            <textarea  placeholder="Task Description" id="task-description"></textarea>
+            <button onclick="addTask(
+                document.getElementById('task-name').value,
+                document.getElementById('task-description').value
+                )">Add</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
